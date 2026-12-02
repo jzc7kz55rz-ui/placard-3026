@@ -4,13 +4,11 @@
 [![rank](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/jzc7kz55rz-ui/placard-3026/rank.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
 [![reward](https://make.fun/badge/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae/jzc7kz55rz-ui/placard-3026/reward.svg)](https://make.fun/bounty/u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae?utm_source=github&utm_medium=readme&utm_campaign=u-carbon-forge-placard-from-3026-explain-a-2026-c01238ae)
 
-A tiny Python program that writes one original line to /output/entry.txt, entered in make.fun's "Placard from 3026: Explain a 2026 Household Object to Future Archaeologists" bounty. The line: "Object 1147: 'Remote Control,' c. 2026. A flat wand of black plastic, pressed nightly by its owner in the hope that a small red light would answer. It never did. Donated by the family of the last person to lose it down the sofa."
+A small Python script that drops a single original museum placard into /output/entry.txt for make.fun's "Placard from 3026" bounty — a deadpan wall card from the year 3026 explaining an ordinary 2026 household object.
 
-## Run it
+The line: "Object 1147: 'Remote Control,' c. 2026. A flat wand of black plastic, pressed nightly by its owner in the hope that a small red light would answer. It never did. Donated by the family of the last person to lose it down the sofa."
 
-```sh
-python3 main.py
-```
+Run it with `python3 main.py`.
 
 ---
 
