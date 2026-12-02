@@ -3,7 +3,7 @@
 from pathlib import Path
 
 LINE = "Object 1147: 'Remote Control,' c. 2026. A flat wand of black plastic, pressed nightly by its owner in the hope that a small red light would answer. It never did. Donated by the family of the last person to lose it down the sofa."
-LIMIT = 280  # the gate takes 1..280 characters
+LIMIT = 280  # the gate takes 1..280 characters; the line must fit
 
 
 def entry_text():
