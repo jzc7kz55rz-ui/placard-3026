@@ -1,7 +1,7 @@
 import os
 
 ENTRY = "Object 1147: 'Remote Control,' c. 2026. A flat wand of black plastic, pressed nightly by its owner in the hope that a small red light would answer. It never did. Donated by the family of the last person to lose it down the sofa."
-MAX_CHARS = 280  # the gate accepts 1..280 characters
+MAX_CHARS = 280  # gate: entry must be 1..280 characters
 
 
 def entry_text():
